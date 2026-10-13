@@ -1,0 +1,371 @@
+{
+  "stages": {
+    "1": {
+      "idle_hearts": {
+        "0": [
+          "S1/hearts/h0_00.png",
+          "S1/hearts/h0_01.png",
+          "S1/hearts/h0_02.png",
+          "S1/hearts/h0_03.png"
+        ],
+        "1": [
+          "S1/hearts/h1_00.png",
+          "S1/hearts/h1_01.png",
+          "S1/hearts/h1_02.png",
+          "S1/hearts/h1_03.png"
+        ],
+        "2": [
+          "S1/hearts/h2_00.png",
+          "S1/hearts/h2_01.png",
+          "S1/hearts/h2_02.png",
+          "S1/hearts/h2_03.png"
+        ],
+        "3": [
+          "S1/hearts/h3_00.png",
+          "S1/hearts/h3_01.png",
+          "S1/hearts/h3_02.png",
+          "S1/hearts/h3_03.png"
+        ],
+        "4": [
+          "S1/hearts/h4_00.png",
+          "S1/hearts/h4_01.png",
+          "S1/hearts/h4_02.png",
+          "S1/hearts/h4_03.png"
+        ],
+        "5": [
+          "S1/hearts/h5_00.png",
+          "S1/hearts/h5_01.png",
+          "S1/hearts/h5_02.png",
+          "S1/hearts/h5_03.png"
+        ],
+        "6": [
+          "S1/hearts/h6_00.png",
+          "S1/hearts/h6_01.png",
+          "S1/hearts/h6_02.png",
+          "S1/hearts/h6_03.png"
+        ],
+        "7": [
+          "S1/hearts/h7_00.png",
+          "S1/hearts/h7_01.png",
+          "S1/hearts/h7_02.png",
+          "S1/hearts/h7_03.png"
+        ],
+        "8": [
+          "S1/hearts/h8_00.png",
+          "S1/hearts/h8_01.png",
+          "S1/hearts/h8_02.png",
+          "S1/hearts/h8_03.png"
+        ],
+        "9": [
+          "S1/hearts/h9_00.png",
+          "S1/hearts/h9_01.png",
+          "S1/hearts/h9_02.png",
+          "S1/hearts/h9_03.png"
+        ],
+        "10": [
+          "S1/hearts/h10_00.png",
+          "S1/hearts/h10_01.png",
+          "S1/hearts/h10_02.png",
+          "S1/hearts/h10_03.png"
+        ]
+      },
+      "good": [
+        "S1/good/f_00.png",
+        "S1/good/f_01.png",
+        "S1/good/f_02.png",
+        "S1/good/f_03.png",
+        "S1/good/f_04.png",
+        "S1/good/f_05.png",
+        "S1/good/f_06.png",
+        "S1/good/f_07.png",
+        "S1/good/f_08.png"
+      ],
+      "bad": [
+        "S1/bad/f_00.png",
+        "S1/bad/f_01.png",
+        "S1/bad/f_02.png",
+        "S1/bad/f_03.png",
+        "S1/bad/f_04.png",
+        "S1/bad/f_05.png",
+        "S1/bad/f_06.png",
+        "S1/bad/f_07.png",
+        "S1/bad/f_08.png",
+        "S1/bad/f_09.png",
+        "S1/bad/f_10.png",
+        "S1/bad/f_11.png",
+        "S1/bad/f_12.png",
+        "S1/bad/f_13.png",
+        "S1/bad/f_14.png",
+        "S1/bad/f_15.png"
+      ],
+      "evolve_gate": [
+        "S1/evolve_gate/f_00.png",
+        "S1/evolve_gate/f_01.png",
+        "S1/evolve_gate/f_02.png",
+        "S1/evolve_gate/f_03.png"
+      ]
+    },
+    "2": {
+      "levelup": [
+        "S2/levelup/f_00.png",
+        "S2/levelup/f_01.png",
+        "S2/levelup/f_02.png",
+        "S2/levelup/f_03.png",
+        "S2/levelup/f_04.png",
+        "S2/levelup/f_05.png"
+      ],
+      "idle_hearts": {
+        "0": [
+          "S2/hearts/h0_00.png",
+          "S2/hearts/h0_01.png",
+          "S2/hearts/h0_02.png",
+          "S2/hearts/h0_03.png"
+        ],
+        "1": [
+          "S2/hearts/h1_00.png",
+          "S2/hearts/h1_01.png",
+          "S2/hearts/h1_02.png",
+          "S2/hearts/h1_03.png"
+        ],
+        "2": [
+          "S2/hearts/h2_00.png",
+          "S2/hearts/h2_01.png",
+          "S2/hearts/h2_02.png",
+          "S2/hearts/h2_03.png"
+        ],
+        "3": [
+          "S2/hearts/h3_00.png",
+          "S2/hearts/h3_01.png",
+          "S2/hearts/h3_02.png",
+          "S2/hearts/h3_03.png"
+        ],
+        "4": [
+          "S2/hearts/h4_00.png",
+          "S2/hearts/h4_01.png",
+          "S2/hearts/h4_02.png",
+          "S2/hearts/h4_03.png"
+        ],
+        "5": [
+          "S2/hearts/h5_00.png",
+          "S2/hearts/h5_01.png",
+          "S2/hearts/h5_02.png",
+          "S2/hearts/h5_03.png"
+        ],
+        "6": [
+          "S2/hearts/h6_00.png",
+          "S2/hearts/h6_01.png",
+          "S2/hearts/h6_02.png",
+          "S2/hearts/h6_03.png"
+        ],
+        "7": [
+          "S2/hearts/h7_00.png",
+          "S2/hearts/h7_01.png",
+          "S2/hearts/h7_02.png",
+          "S2/hearts/h7_03.png"
+        ],
+        "8": [
+          "S2/hearts/h8_00.png",
+          "S2/hearts/h8_01.png",
+          "S2/hearts/h8_02.png",
+          "S2/hearts/h8_03.png"
+        ],
+        "9": [
+          "S2/hearts/h9_00.png",
+          "S2/hearts/h9_01.png",
+          "S2/hearts/h9_02.png",
+          "S2/hearts/h9_03.png"
+        ],
+        "10": [
+          "S2/hearts/h10_00.png",
+          "S2/hearts/h10_01.png",
+          "S2/hearts/h10_02.png",
+          "S2/hearts/h10_03.png"
+        ]
+      },
+      "good": [
+        "S2/good/f_00.png",
+        "S2/good/f_01.png",
+        "S2/good/f_02.png",
+        "S2/good/f_03.png",
+        "S2/good/f_04.png",
+        "S2/good/f_05.png",
+        "S2/good/f_06.png",
+        "S2/good/f_07.png",
+        "S2/good/f_08.png",
+        "S2/good/f_09.png",
+        "S2/good/f_10.png",
+        "S2/good/f_11.png"
+      ],
+      "bad": [
+        "S2/bad/f_00.png",
+        "S2/bad/f_01.png",
+        "S2/bad/f_02.png",
+        "S2/bad/f_03.png",
+        "S2/bad/f_04.png",
+        "S2/bad/f_05.png",
+        "S2/bad/f_06.png",
+        "S2/bad/f_07.png"
+      ],
+      "evolve_gate": [
+        "S2/evolve_gate/f_00.png",
+        "S2/evolve_gate/f_01.png",
+        "S2/evolve_gate/f_02.png",
+        "S2/evolve_gate/f_03.png"
+      ]
+    },
+    "3": {
+      "levelup": [
+        "S3/levelup/f_00.png",
+        "S3/levelup/f_01.png",
+        "S3/levelup/f_02.png",
+        "S3/levelup/f_03.png",
+        "S3/levelup/f_04.png",
+        "S3/levelup/f_05.png"
+      ],
+      "idle_hearts": {
+        "0": [
+          "S3/hearts/h0_00.png",
+          "S3/hearts/h0_01.png",
+          "S3/hearts/h0_02.png",
+          "S3/hearts/h0_03.png"
+        ],
+        "1": [
+          "S3/hearts/h1_00.png",
+          "S3/hearts/h1_01.png",
+          "S3/hearts/h1_02.png",
+          "S3/hearts/h1_03.png"
+        ],
+        "2": [
+          "S3/hearts/h2_00.png",
+          "S3/hearts/h2_01.png",
+          "S3/hearts/h2_02.png",
+          "S3/hearts/h2_03.png"
+        ],
+        "3": [
+          "S3/hearts/h3_00.png",
+          "S3/hearts/h3_01.png",
+          "S3/hearts/h3_02.png",
+          "S3/hearts/h3_03.png"
+        ],
+        "4": [
+          "S3/hearts/h4_00.png",
+          "S3/hearts/h4_01.png",
+          "S3/hearts/h4_02.png",
+          "S3/hearts/h4_03.png"
+        ],
+        "5": [
+          "S3/hearts/h5_00.png",
+          "S3/hearts/h5_01.png",
+          "S3/hearts/h5_02.png",
+          "S3/hearts/h5_03.png"
+        ],
+        "6": [
+          "S3/hearts/h6_00.png",
+          "S3/hearts/h6_01.png",
+          "S3/hearts/h6_02.png",
+          "S3/hearts/h6_03.png"
+        ],
+        "7": [
+          "S3/hearts/h7_00.png",
+          "S3/hearts/h7_01.png",
+          "S3/hearts/h7_02.png",
+          "S3/hearts/h7_03.png"
+        ],
+        "8": [
+          "S3/hearts/h8_00.png",
+          "S3/hearts/h8_01.png",
+          "S3/hearts/h8_02.png",
+          "S3/hearts/h8_03.png"
+        ],
+        "9": [
+          "S3/hearts/h9_00.png",
+          "S3/hearts/h9_01.png",
+          "S3/hearts/h9_02.png",
+          "S3/hearts/h9_03.png"
+        ],
+        "10": [
+          "S3/hearts/h10_00.png",
+          "S3/hearts/h10_01.png",
+          "S3/hearts/h10_02.png",
+          "S3/hearts/h10_03.png"
+        ]
+      },
+      "good": [
+        "S3/good/f_00.png",
+        "S3/good/f_01.png",
+        "S3/good/f_02.png",
+        "S3/good/f_03.png",
+        "S3/good/f_04.png",
+        "S3/good/f_05.png",
+        "S3/good/f_06.png",
+        "S3/good/f_07.png",
+        "S3/good/f_08.png",
+        "S3/good/f_09.png",
+        "S3/good/f_10.png",
+        "S3/good/f_11.png"
+      ],
+      "bad": [
+        "S3/bad/f_00.png",
+        "S3/bad/f_01.png",
+        "S3/bad/f_02.png",
+        "S3/bad/f_03.png",
+        "S3/bad/f_04.png",
+        "S3/bad/f_05.png",
+        "S3/bad/f_06.png",
+        "S3/bad/f_07.png",
+        "S3/bad/f_08.png",
+        "S3/bad/f_09.png",
+        "S3/bad/f_10.png",
+        "S3/bad/f_11.png"
+      ],
+      "end": [
+        "S3/end/f_00.png",
+        "S3/end/f_01.png",
+        "S3/end/f_02.png",
+        "S3/end/f_03.png",
+        "S3/end/f_04.png",
+        "S3/end/f_05.png"
+      ]
+    }
+  },
+  "loading": {
+    "boot": [
+      "loading/f_00.png",
+      "loading/f_01.png",
+      "loading/f_02.png",
+      "loading/f_03.png",
+      "loading/f_04.png",
+      "loading/f_05.png",
+      "loading/f_06.png",
+      "loading/f_07.png",
+      "loading/f_08.png",
+      "loading/f_09.png",
+      "loading/f_10.png",
+      "loading/f_11.png",
+      "loading/f_12.png",
+      "loading/f_13.png",
+      "loading/f_14.png"
+    ],
+    "shutdown": [
+      "loading/f_14.png",
+      "loading/f_13.png",
+      "loading/f_12.png",
+      "loading/f_11.png",
+      "loading/f_10.png",
+      "loading/f_09.png",
+      "loading/f_08.png",
+      "loading/f_07.png",
+      "loading/f_06.png",
+      "loading/f_05.png",
+      "loading/f_04.png",
+      "loading/f_03.png",
+      "loading/f_02.png",
+      "loading/f_01.png",
+      "loading/f_00.png"
+    ]
+  },
+  "meta": {
+    "hearts_to_evolve": 10,
+    "button": "喂食"
+  }
+}

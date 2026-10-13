@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+  <title>ROLO</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/pet.css" />
+</head>
+<body>
+  <div class="world" aria-hidden="true">
+    <div class="wash wash-a"></div>
+    <div class="wash wash-b"></div>
+    <div class="wash wash-c"></div>
+    <div class="wash wash-d"></div>
+    <div class="block blk-1"></div>
+    <div class="block blk-2"></div>
+    <div class="block blk-3"></div>
+    <div class="block blk-4"></div>
+  </div>
+
+  <div class="shell">
+    <div class="device-stage">
+      <div class="halo"></div>
+      <div class="device" id="device">
+        <button type="button" class="power" id="btn-power" title="开关" aria-label="power"></button>
+        <div class="screen-frame">
+          <canvas id="pet" width="320" height="240"></canvas>
+        </div>
+        <button type="button" class="feed" id="btn-feed" disabled>喂食</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./js/manifest.js"></script>
+  <script src="./js/pet-agent.js"></script>
+  <script src="./js/pet-render.js"></script>
+  <script src="./js/pet-app.js"></script>
+</body>
+</html>
