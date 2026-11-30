@@ -7,7 +7,7 @@ Feed one day of posture data → good/bad animation → hearts → evolve ROLO01
 
 After GitHub Pages is on:
 
-`https://YOUR_USERNAME.github.io/rolo-feed/`
+`https://OctO328.github.io/rolo-feed/`
 
 ## Local
 
